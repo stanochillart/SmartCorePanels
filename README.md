@@ -20,4 +20,6 @@ No account. No ads. When the call fails, you see the error.
 
 **[Download SmartCorePanels](https://github.com/stanochillart/SmartCorePanels/releases/download/v1.0/SmartCorePanels-1.0.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

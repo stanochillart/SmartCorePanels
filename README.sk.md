@@ -20,4 +20,6 @@ Bez účtu. Bez reklám. Keď volanie zlyhá, uvidíš chybu.
 
 **[Stiahnuť SmartCorePanels](https://github.com/stanochillart/SmartCorePanels/releases/download/v1.0/SmartCorePanels-1.0.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
